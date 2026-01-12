@@ -1,0 +1,1 @@
+Unable to copy 'C:\\Users\\smsha\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\venv\\scripts\\nt\\venvlauncher.exe' to 'C:\\dev\\Build-a-Complete-Medical-Chatbot-with-LLMs-Langchain-Pinecone-Flask-AWS\\.venv\\Scripts\\python.exe'
