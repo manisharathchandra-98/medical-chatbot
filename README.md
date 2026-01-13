@@ -71,7 +71,7 @@ Answer -> Flask -> UI
 - OpenAI via langchain_openai (ChatOpenAI, model: gpt-4o)
 - Pinecone via langchain_pinecone (vector store + retrieval)
 - Hugging Face embeddings (via src.helper)
-- python .env (load .env) + .env file for secrets
+- python-dotenv (load .env) + .env file for secrets
 - Custom modules: src.helper, src.prompt
 
 Setup
